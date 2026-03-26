@@ -1,0 +1,17 @@
+*{
+  padding: 0px;
+  margin: 0px;
+}
+
+
+.app {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+.head1{
+  background-color: aqua;
+  padding: 20px;
+  color: black;
+}
